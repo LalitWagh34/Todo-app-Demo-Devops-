@@ -1,0 +1,9 @@
+{
+  "name": "todo-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Node.js demo for Docker and Jenkins practice",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

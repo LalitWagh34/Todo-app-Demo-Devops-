@@ -12,5 +12,11 @@ pipeline {
                 echo 'Source code downloaded successfully!'
             }
         }
+
+        stage('Build Docker image') {
+            steps {
+                bat 'docker build -t todo-app:latest .'
+            }
+        }
     }
 }

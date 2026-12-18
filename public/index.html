@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#245b46">
+  <title>Daylight — A little space to get things done</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div id="notice" class="notice" role="alert" hidden></div>
+  <main id="signin" class="signin">
+    <section class="intro">
+      <a class="brand" href="/" aria-label="Daylight home"><span class="brand-icon">✳</span> daylight<span class="brand-dot">.</span></a>
+      <div class="intro-copy"><span class="eyebrow">A LITTLE LESS NOISE</span><h1>Make room for<br>what matters.</h1><p>Your ideas, errands, and next big thing.<br>One simple place to move them forward.</p>
+        <div class="preview-note"><span class="note-label">TODAY'S LITTLE WINS</span><p><span class="fake-check">✓</span> Start with one small thing</p><p><span class="fake-circle"></span> Make a little progress</p><p><span class="fake-circle"></span> Leave room to breathe</p><span class="note-footer">You've got this. ↗</span></div>
+      </div>
+      <span class="intro-footer">Small steps. Brighter days.</span>
+    </section>
+    <section class="signin-panel"><div class="signin-card"><span class="eyebrow">YOUR FRESH START</span><h2>Welcome to Daylight</h2><p>Settle in. Let's take today one task at a time.</p>
+      <form id="signin-form">
+        <label for="name">Your name</label><input id="name" name="name" autocomplete="given-name" placeholder="e.g. Lalit" required maxlength="50">
+        <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254">
+        <button class="primary signin-button" type="submit">Step into your day <span>↗</span></button>
+      </form>
+      <p class="local-note"><span>◈</span> Just a local demo. No password or account needed. Your profile and tasks stay in this browser; anyone using it can access them.</p>
+    </div></section>
+  </main>
+
+  <div id="workspace" class="workspace" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-icon">✳</span> daylight<span class="brand-dot">.</span></a>
+      <p class="nav-label">YOUR SPACE</p>
+      <div class="nav-active"><span>☷</span> My tasks <span id="sidebar-count" class="badge">0</span></div>
+      <div class="sidebar-note"><span>☀</span><p>A little progress,<br>every single day.</p></div>
+      <div class="profile"><span id="avatar" class="avatar"></span><div class="profile-copy"><strong id="profile-name"></strong><span>Local workspace</span></div><button id="signout" class="icon-button" title="Sign out" aria-label="Sign out">↪</button></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><span>My workspace <span class="breadcrumb">/ My tasks</span></span><span id="date"></span></header>
+      <section class="task-content">
+        <div class="page-heading"><div><span class="eyebrow">A LITTLE FOCUS GOES A LONG WAY</span><h1 id="greeting"></h1><p>Clear your mind. Write it down. Make it happen.</p></div><span class="sun-art" aria-hidden="true">☀</span></div>
+        <div class="stats"><div><span class="stat-label">On your list</span><strong id="total-count">0</strong></div><div><span class="stat-label">Still to do</span><strong id="active-count">0</strong></div><div><span class="stat-label">Little wins</span><strong id="done-count">0</strong></div></div>
+        <section class="task-panel" aria-label="Your tasks">
+          <form id="task-form" class="task-form"><span aria-hidden="true">＋</span><label class="sr-only" for="task-input">New task</label><input id="task-input" placeholder="What would you like to get done?" required maxlength="200" autocomplete="off"><button class="primary" type="submit">Add task <span>↗</span></button></form>
+          <div class="task-toolbar"><div class="filters" role="group" aria-label="Filter tasks"><button data-filter="all" class="selected" aria-pressed="true">All tasks</button><button data-filter="active" aria-pressed="false">To do</button><button data-filter="completed" aria-pressed="false">Completed</button></div><button id="clear-completed" class="text-button">Clear completed</button></div>
+          <ul id="task-list" class="task-list" aria-label="Todo list"></ul>
+          <div id="empty-state" class="empty-state"><span aria-hidden="true">✧</span><h3>A little space for something good.</h3><p>Add your first task above. Small steps count.</p></div>
+          <footer class="task-footer"><span id="remaining" aria-live="polite"></span><span>One thing at a time.</span></footer>
+        </section>
+        <p class="storage-note">◈ Saved automatically in this browser. Your next step will be here when you return.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
